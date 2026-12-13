@@ -9,8 +9,12 @@ I’m a Statistics student at Universitas Padjadjaran interested in statistical 
 - [Monetary Poverty Modeling in Indonesia](https://github.com/gregopradana-ship-it/indonesia-multidimensional-poverty-ml) — Compares SVR, shallow and deep neural networks, and linear baselines to model monetary poverty across 514 Indonesian regencies and cities. Includes a research report, reproducible R analysis, and an [interactive dashboard](https://gregopradana-ship-it.github.io/indonesia-multidimensional-poverty-ml/).
 - [Jakarta Air Temperature Forecasting](https://github.com/gregopradana-ship-it/SSAUdaraJakarta) — Uses Singular Spectrum Analysis in R to decompose monthly temperatures and forecast the next 12 months. The [dashboard](https://gregopradana-ship-it.github.io/SSAUdaraJakarta/) shows the SSA steps and compares holdout accuracy with two seasonal baselines.
 
-## Contributions
+## Team Projects and Contributions
 
+- [RASIO 10.0 · Multilevel Analysis of Mathematics Achievement](https://github.com/Febrianggi/final-round-RASIO) — Team project from the statistics olympiad finals. Used multilevel models to examine mathematics achievement across 900 students in 30 schools.
+- [West Java Dengue Incidence](https://github.com/Febrianggi/stat-comp) — Team project that uses Poisson GEE in R to study how water and sanitation access relate to dengue incidence across 27 regencies and cities.
+- [Global Well-Being](https://github.com/Febrianggi/global-well-being) — Team project that uses PCA and K-means in R to group 145 countries based on well-being indicators.
+- [GFF Farma](https://github.com/Febrianggi/php-mysql-pharmacy-database) — Team project that uses PHP and MySQL to manage pharmacy inventory, customers, and purchase transactions.
 - [Indonesia Flood Vulnerability 2025](https://github.com/Febrianggi/ind-flood-vuln) — Contributed to a project that uses PCA and clustering to compare flood vulnerability across Indonesia’s 38 provinces. [Live dashboard](https://febrianggi.github.io/ind-flood-vuln/)
 
 ## Experience
