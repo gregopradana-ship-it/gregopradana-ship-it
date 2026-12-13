@@ -25,6 +25,10 @@ I’m a Statistics student at Universitas Padjadjaran interested in statistical 
 
 **Award** · Winner and Best Presentation, RASIO 10.0 Statistics Olympiad (2026).
 
+## Publications
+
+- [**Statistical Quality Control**](https://play.google.com/store/books/details?id=x0sCEgAAQBAJ) — Co-authored a 2026 book on statistical process control, covering process variation, control charts, and multivariate quality control with worked examples.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/gregoriusadiyatma/) · [Email](mailto:grego.pradana@gmail.com)
