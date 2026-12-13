@@ -2,6 +2,8 @@
 
 I’m a Statistics student at Universitas Padjadjaran interested in statistical modeling, machine learning, and financial analytics. I use R, Python, and SQL to work with data, and Power BI and Tableau to communicate results.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoriusadiyatma/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:grego.pradana@gmail.com)
+
 ## Projects
 
 - [Monetary Poverty Modeling in Indonesia](https://github.com/gregopradana-ship-it/indonesia-multidimensional-poverty-ml) — Compares SVR, shallow and deep neural networks, and linear baselines to model monetary poverty across 514 Indonesian regencies and cities. Includes a research report, reproducible R analysis, and an [interactive dashboard](https://gregopradana-ship-it.github.io/indonesia-multidimensional-poverty-ml/).
