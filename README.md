@@ -6,6 +6,7 @@ I’m a Statistics student at Universitas Padjadjaran interested in statistical 
 
 ## Projects
 
+- [Bitcoin Predict](https://github.com/gregopradana-ship-it/bitcoin-predict) — Combines a Python 30-minute BTC/IDR forecasting engine and self-contained market dashboard with a six-phase R Shiny terminal comparing ARIMA, ETS, Empirical, Random Forest, XGBoost, and LSTM across 1-day, 7-day, and 30-day horizons.
 - [Monetary Poverty Modeling in Indonesia](https://github.com/gregopradana-ship-it/indonesia-multidimensional-poverty-ml) — Compares SVR, shallow and deep neural networks, and linear baselines to model monetary poverty across 514 Indonesian regencies and cities. Includes a research report, reproducible R analysis, and an [interactive dashboard](https://gregopradana-ship-it.github.io/indonesia-multidimensional-poverty-ml/).
 - [Jakarta Air Temperature Forecasting](https://github.com/gregopradana-ship-it/SSAUdaraJakarta) — Uses Singular Spectrum Analysis in R to decompose monthly temperatures and forecast the next 12 months. The [dashboard](https://gregopradana-ship-it.github.io/SSAUdaraJakarta/) shows the SSA steps and compares holdout accuracy with two seasonal baselines.
 
