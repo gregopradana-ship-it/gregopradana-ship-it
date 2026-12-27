@@ -2,7 +2,11 @@
 
 I’m a Statistics student at Universitas Padjadjaran interested in statistical modeling, machine learning, and financial analytics. I use R, Python, and SQL to work with data, and Power BI and Tableau to communicate results.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoriusadiyatma/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:grego.pradana@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-FB5607?style=flat-square&logo=githubpages&logoColor=white)](https://gregopradana-ship-it.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregoriusadiyatma/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:grego.pradana@gmail.com)
+
+## Featured Portfolio
+
+- [**Personal Portfolio Website**](https://gregopradana-ship-it.github.io/portfolio/) ([Repository](https://github.com/gregopradana-ship-it/portfolio)) — Interactive showcase of 13 statistical modeling, machine learning, and dashboard projects, structured case studies, RASIO 10.0 honors, 14 archived credentials and papers, and a downloadable public CV.
 
 ## Projects
 
