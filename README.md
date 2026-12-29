@@ -33,6 +33,7 @@ I’m a Statistics student at Universitas Padjadjaran interested in statistical 
 ## Publications
 
 - [**Statistical Quality Control**](https://play.google.com/store/books/details?id=x0sCEgAAQBAJ) — Co-authored a 2026 book on statistical process control, covering process variation, control charts, and multivariate quality control with worked examples.
+- [**Analisis Well-Being Global Dengan Reduksi Dimensi dan Clustering**](https://statistics.unpad.ac.id/departemen/?journal=prosidingsns&page=article&op=1922) (*Prosiding Seminar Nasional Statistika*, FMIPA Universitas Padjadjaran, Vol. 14, 2026, pp. 391-412): Co-authored a proceedings paper that applies PCA (88.172% variance explained) and K-Means clustering to 145 countries from the 2025 World Happiness Report. ([DOI](https://doi.org/10.24198/sns.1922) · [Repository](https://github.com/Febrianggi/global-well-being))
 
 ## Contact
 
